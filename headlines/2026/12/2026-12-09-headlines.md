@@ -1,0 +1,11 @@
+# AI Headlines — 2026-12-09
+
+- [State of AI, 2026 (OpenRouter)](https://openrouter.ai/state-of-ai/2026) — OpenRouter's annual data report: total tokens grew 25× to 3.13 quadrillion, agentic API keys rose from 19% to 79% of token volume, and blended cost per million tokens fell 84%—most of that from cache hits and open-weight migration, not cheaper model prices. *(December 8, 2026)*
+
+- [Copilot Fusion: #1 among coding agents at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub's multi-model routing agent tops the Artificial Analysis Coding Agent Index v2.1 at 60 points, costing $4.13/task vs. $11.42+ for Claude Code with Opus 5.5; uses cascade (cheap → judge → strong) and critique (draft → cross-family review → revise) routing patterns. *(December 8, 2026)*
+
+- [Nano Banana 3: Google's new image model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — Google announces its latest image generation model: object isolation with tap/doodle/text, layer splitting into background/objects/text, editable SVG output in the API, 1K/2K native resolution with 4K/8K upscaling, and consistency across multi-turn edits; uses Gemini world knowledge for accurate subject rendering. *(December 8, 2026)*
+
+- [Donald Knuth's Christmas Lecture: "Claude and The Art of Computer Programming"](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) — Firsthand account of Knuth's annual Stanford lecture: errata submissions surged to hundreds-per-report as AI found bugs in TAOCP, some LLM-generated reports tackled "future research" chapter questions, and an AI agent allegedly found a deeper error a scholar later fixed. *(December 8, 2026)*
+
+- [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) — Developer benchmarks Qwen4 35B A3B against GPT Terra 6.1 on a real coding task: comparable output quality but 89 min vs. 58 min, with the local model needing more corrections for unstated requirements; proposes a hybrid workflow (frontier for planning, local for implementation) cutting token spend ~80%. *(December 7, 2026)*
