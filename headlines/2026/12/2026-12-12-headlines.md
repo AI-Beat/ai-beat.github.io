@@ -1,0 +1,9 @@
+# AI Headlines — 2026-12-12
+
+- [TRACE Act introduced: KYC requirements for open-weight AI model downloads](https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/) — Bipartisan House bill (H.R. 11301) would require Hugging Face and GitHub to verify identities of users who upload or download "covered" AI models associated with China, Iran, or North Korea; scope covers fine-tunes, distillations, quantizations, and merges; Commerce gets authority to expand definitions; fines up to $50,000 for platforms. *(December 9, 2026)*
+
+- [OpenFace: a permanent, censorship-resistant BitTorrent archive for open AI models](https://openface.co/) — Volunteer-run, MIT-licensed project stores only manifests and torrent metadata centrally while distributing files over BitTorrent v2 and HTTP WebSeeds; files verified with SHA-256 Merkle trees over 16 KiB blocks; "witness workers" sign integrity proofs with Ed25519; archive shows 130,109 models and ~1,240 TB; launched on Hacker News the same week as the TRACE Act. *(December 11, 2026)*
+
+- [Evolution Strategies at Scale: LLM fine-tuning without backprop, at ICML 2026](https://proceedings.mlr.press/v306/qiu26f.html) — First successful full-parameter ES fine-tuning of billion-parameter LLMs, using populations as small as 30; outperforms RL on delayed rewards, training stability, and reward hacking resistance; RL failed on some base LLMs entirely while ES produced consistent results across all; backpropagation-free. *(ICML 2026, September 2025 preprint)*
+
+- [TensorFlow 2.22: bug fixes and dependency updates only, new work directed to Keras/JAX](https://developers.googleblog.com/whats-new-in-tensorflow-222/) — Google's TF team shifts to critical-bug-only maintenance mode; Python 3.14 support and cuDNN 9.x packages included; new generative AI work directed to Keras 3, JAX, and TorchTPU; TF Lite users told to migrate to LiteRT. *(December 9, 2026)*
