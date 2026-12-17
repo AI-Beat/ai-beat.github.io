@@ -1,0 +1,9 @@
+# AI Headlines — 2026-12-17
+
+- [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) — Mathematician Álvaro Lozano-Robledo calls on the community to censure Levent Alpöge for releasing AI-assisted theorem proofs as 14.5 million lines of obfuscated Lean code with randomized identifiers, calling it anti-scientific; comments sharply divided on whether a compiling Lean proof requires human-readable explanation. *(December 16, 2026)*
+
+- [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) — MIT's Drew Sutherland publishes verification of 62 additional theorems proved but not announced by the Alpöge–Anonymous–Claude collaboration; covers arithmetic dynamics, effective Diophantine equations, abc-type bounds, and Galois representations; all 480 checks pass with only Lean's standard three axioms. *(December 2026)*
+
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — Google releases its first full-duplex dialogue model; Duplex can listen while speaking, give backchannel cues mid-sentence, and watch camera or screen continuously; Live 1 raises Tau-Bench 3.0 Voice from 79.2% to 88.0%; implicit context caching gives a 95% discount on cached input tokens; both available via Google AI Studio and the Live Interactions API. *(December 16, 2026)*
+
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google's frontier cybersecurity model covering vulnerability discovery, exploitation, pen testing, patching, and malware reverse engineering; access restricted to approved partners through the Fairwind Beacon tier. *(December 16, 2026)*
