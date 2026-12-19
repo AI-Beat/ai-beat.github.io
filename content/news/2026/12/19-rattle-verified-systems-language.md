@@ -3,7 +3,7 @@ title: "Rattle Bets That Proofs Will Be Cheaper Than Tests"
 date: 2026-12-19T06:30:00+00:00
 draft: false
 slug: rattle-verified-systems-language
-categories: [formal-verification]
+categories: [tools]
 tags: [formal-verification, programming-languages, anthropic]
 params:
   author: AI Beat Desk
