@@ -1,6 +1,6 @@
 ---
 title: "A Model That Won't Help Build Its Successor"
-date: 2026-12-20T06:12:00Z
+date: 2026-12-20T06:10:00Z
 draft: false
 slug: anthropic-pretraining-block-backlash
 categories: [policy]
