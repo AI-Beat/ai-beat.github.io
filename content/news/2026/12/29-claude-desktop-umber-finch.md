@@ -1,6 +1,6 @@
 ---
 title: "Umber Finch: The Hidden Check in Claude Desktop"
-date: 2026-12-29T06:20:00+00:00
+date: 2026-12-29T06:08:00+00:00
 draft: false
 slug: claude-desktop-umber-finch
 categories: [security]

@@ -1,6 +1,6 @@
 ---
 title: "Apollo 8 May Have Photographed a Nuclear Test, and the Model Was Only the Search Engine"
-date: 2026-12-29T06:25:00+00:00
+date: 2026-12-29T06:09:00+00:00
 draft: false
 slug: apollo-8-nuclear-flash
 categories: [science]
